@@ -1,0 +1,8 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Merges time ranges based on a given threshold",
+  "main": "index.mjs",
+  "author": "Rahul Kumar",
+  "license": "ISC"
+}
